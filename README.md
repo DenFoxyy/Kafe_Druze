@@ -44,7 +44,7 @@ python app.py
 
 Opens at `http://127.0.0.1:5000`.
 
-Before running, update `DB_CONFIG` in `db_config.py` with your MySQL credentials. The `bookings` table is created automatically on first start.
+Before running, update `DB_CONFIG` in `db_config.py` with your MySQL credentials. You don't need to set up the database manually — the `bookings` table is created automatically when the app starts for the first time.
 
 ---
 
